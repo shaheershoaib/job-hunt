@@ -1,0 +1,8 @@
+{
+  "name": "job-hunt",
+  "version": "0.1.0",
+  "description": "Find matching jobs, tailor fact-backed resumes, prepare application tabs for manual submission, and track replies and interview practice.",
+  "author": {"name": "Job Hunt contributors"},
+  "license": "UNLICENSED",
+  "keywords": ["job-search", "resume", "applications", "interview-practice"]
+}

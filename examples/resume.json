@@ -1,0 +1,27 @@
+{
+  "first_name": "Alex",
+  "last_name": "Example",
+  "contact": ["candidate@example.test"],
+  "sections": [
+    {
+      "name": "Experience",
+      "entries": [
+        {
+          "heading": "Operations Analyst | Northstar Example Cooperative",
+          "detail": "Jan 2022 to Oct 2026",
+          "bullets": [
+            {"text": "Mapped the sales-to-billing handoff and identified six recurring causes of rework.", "fact": "F001"},
+            {"text": "Maintained the HubSpot change backlog and wrote acceptance criteria for routing updates with Sales Operations and Finance.", "fact": "F002"},
+            {"text": "Tracked and reported monthly handoff errors to the Operations team.", "fact": "F003"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Projects",
+      "entries": [
+        {"bullets": [{"text": "Published a process map in a public portfolio.", "fact": "F004"}]}
+      ]
+    }
+  ]
+}

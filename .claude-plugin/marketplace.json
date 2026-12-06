@@ -1,0 +1,12 @@
+{
+  "name": "shaheershoaib-job-hunt",
+  "description": "The Job Hunt plugin for local Claude Code sessions.",
+  "owner": {"name": "shaheershoaib"},
+  "plugins": [
+    {
+      "name": "job-hunt",
+      "source": "./",
+      "description": "Find matching jobs, tailor resumes, and prepare application tabs for review and submission."
+    }
+  ]
+}
